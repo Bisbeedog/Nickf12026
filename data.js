@@ -1,18 +1,18 @@
 var data = {
     Player: [
         { Name: "Pud", Points: 2 },
-        { Name: "Yuki and Friends", Points: 8 },
+        { Name: "Yuki and Friends", Points: 10 },
         { Name: "Nick", Points: 8},
-        { Name: "Strollin' Outta Q1", Points: 2},
-        { Name: "Dynamic Racing Sloths", Points: 4},
-        { Name: "Baskin Mommins", Points: 2}
+        { Name: "Strollin' Outta Q1", Points: 4},
+        { Name: "Dynamic Racing Sloths", Points: 6},
+        { Name: "Baskin Mommins", Points: 4}
     ],
     Driver: [
         {
             Number: 3,
             Name: "Max Verstappen",
             Team: "Red Bull",
-            Points: 2
+            Points: 4
         },
         {
             Number: 6,
@@ -117,6 +117,12 @@ var data = {
             Points: 0
         },
         {
+            Number: 51,
+            Name: "Rafael Camara",
+            Team: "Haas",
+            Points: 0
+        },
+        {
             Number: 43,
             Name: "Franco Colapinto",
             Team: "Alpine",
@@ -150,7 +156,7 @@ var data = {
             Number: 81,
             Name: "Oscar Piastri",
             Team: "Mclaren",
-            Points: 0
+            Points: 2
         }
     ],
     Race: [
@@ -465,7 +471,7 @@ var data = {
            {
             Name: "Mexican GP",
             Date: "11-01-2026",
-            Finish: [3, 44, 12, 16, 1, 63, 81, 43, 30, 10, 5, 6, 50, 23, 55, 27, 11, 41, 87, 77, 18, 14],
+            Finish: [3, 44, 12, 16, 1, 63, 81, 30, 10, 5, 6, 50, 23, 55, 27, 43, 11, 41, 87, 77, 18, 14],
             Picks: [
                 { Player: "Nick", Drivers: [12, 1, 43] },
                 { Player: "Baskin Mommins", Drivers: [81, 63, 77] },
@@ -475,6 +481,34 @@ var data = {
                 { Player: "Pud", Drivers: [16, 1, 87] }
             ],
             BonusPoints: "+2 Points for Liam Lawson for most places gained"
+           },
+           {
+            Name: "Brazilian GP",
+            Date: "11-08-2026",
+            Finish: [1, 3, 6, 63, 12, 81, 30, 16, 44, 27, 41, 14, 43, 10, 23, 5, 87, 11, 55, 51, 18, 77],
+            Picks: [
+                { Player: "Nick", Drivers: [1, 12, 43] },
+                { Player: "Baskin Mommins", Drivers: [63, 81, 77] },
+                { Player: "Yuki and Friends", Drivers: [3, 6, 14] },
+                { Player: "Strollin' Outta Q1", Drivers: [3, 44, 51] },
+                { Player: "Dynamic Racing Sloths", Drivers: [12, 81, 55] },
+                { Player: "Pud", Drivers: [1, 16, 87] }
+            ],
+            BonusPoints: "+2 Points for Max Verstappen for most places gained"
+           },
+           {
+            Name: "Las Vegas GP",
+            Date: "11-22-2026",
+            Finish: [3, 1, 81, 12, 10, 43, 44, 55, 63, 16, 27, 5, 87, 30, 6, 51, 18, 77, 14, 41, 11, 23],
+            Picks: [
+                { Player: "Nick", Drivers: [1, 12, 43] },
+                { Player: "Baskin Mommins", Drivers: [81, 63, 77] },
+                { Player: "Yuki and Friends", Drivers: [3, 6, 14] },
+                { Player: "Strollin' Outta Q1", Drivers: [3, 44, 51] },
+                { Player: "Dynamic Racing Sloths", Drivers: [12, 81, 55] },
+                { Player: "Pud", Drivers: [1, 16, 87] }
+            ],
+            BonusPoints: "+2 Points for Oscar Piastri for most places gained"
            },
     ]
 }
