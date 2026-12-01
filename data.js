@@ -510,5 +510,19 @@ var data = {
             ],
             BonusPoints: "+2 Points for Oscar Piastri for most places gained"
            },
+           {
+            Name: "Qatar GP",
+            Date: "11-29-2026",
+            Finish: [12, 63, 81, 3, 1, 44, 16, 6, 30, 5, 87, 27, 43, 10, 55, 51, 23, 11, 77, 14, 18, 41],
+            Picks: [
+                { Player: "Nick", Drivers: [12, 1, 43] },
+                { Player: "Baskin Mommins", Drivers: [63, 81, 77] },
+                { Player: "Yuki and Friends", Drivers: [3, 6, 14] },
+                { Player: "Strollin' Outta Q1", Drivers: [3, 44, 51] },
+                { Player: "Dynamic Racing Sloths", Drivers: [12, 81, 55] },
+                { Player: "Pud", Drivers: [1, 16, 87] }
+            ],
+            BonusPoints: "+2 Points for Sergio Perez for most places gained"
+           },
     ]
 }
