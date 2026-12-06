@@ -1,6 +1,6 @@
 var data = {
     Player: [
-        { Name: "Pud", Points: 2 },
+        { Name: "Pud", Points: 4 },
         { Name: "Yuki and Friends", Points: 10 },
         { Name: "Nick", Points: 8},
         { Name: "Strollin' Outta Q1", Points: 4},
@@ -108,7 +108,7 @@ var data = {
             Number: 87,
             Name: "Oliver Bearman",
             Team: "Haas",
-            Points: 2
+            Points: 4
         },
         {
             Number: 50,
@@ -523,6 +523,20 @@ var data = {
                 { Player: "Pud", Drivers: [1, 16, 87] }
             ],
             BonusPoints: "+2 Points for Sergio Perez for most places gained"
+           },
+           {
+            Name: "Abu Dhabi GP",
+            Date: "12-06-2026",
+            Finish: [3, 81, 12, 63, 1, 44, 16, 6, 10, 87, 43, 27, 30, 55, 51, 14, 23, 18, 11, 5, 77, 41],
+            Picks: [
+                { Player: "Nick", Drivers: [12, 1, 43] },
+                { Player: "Baskin Mommins", Drivers: [81, 63, 77] },
+                { Player: "Yuki and Friends", Drivers: [3, 6, 14] },
+                { Player: "Strollin' Outta Q1", Drivers: [3, 44, 51] },
+                { Player: "Dynamic Racing Sloths", Drivers: [81, 12, 55] },
+                { Player: "Pud", Drivers: [1, 16, 87] }
+            ],
+            BonusPoints: "+2 Points for Oliver Bearman for most places gained"
            },
     ]
 }
